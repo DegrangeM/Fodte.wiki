@@ -1,4 +1,4 @@
-Voici un petit tutoriel pour vous guider dans la réalisation pas à pas d'un document libreoffice contenant un formulaire. Vous trouverez des tutoriels plus complets sur internet mais ce tutoriel contient quelques spécificités liées à Fodte.
+Voici un petit tutoriel pour vous guider dans la réalisation pas à pas d'un document LibreOffice contenant un formulaire. Vous trouverez des tutoriels plus complets sur internet mais ce tutoriel contient quelques spécificités liées à Fodte.
 
 1. Créez un nouveau document libreoffice writer
 1. Dans le menu `Formulaire`, sélectionnez `Zone de texte`.<br>
