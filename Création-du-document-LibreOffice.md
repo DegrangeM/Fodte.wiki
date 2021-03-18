@@ -10,6 +10,8 @@ Voici un petit tutoriel pour vous guider dans la réalisation pas à pas d'un do
 1. Vous pouvez si vous le souhaitez modifier l'option `Type de texte` en `Multi-ligne` si vous souhaitez que l'on puisse saisir plusieurs lignes de texte.
 1. Pour tester votre formulaire, vous devrez désactiver le mode conception en passant par le menu `Formulaire`.
 
+Votre document est prêt, vous pouvez ajouter d'autres zones de textes ou d'autres types de contrôle selon vos besoin.
+
 Pour aller plus loin, voici d'autres explications sur l'ajout d'une zone de liste et d'une case à cocher.
 
 1. Réactivez le mode conception, puis ajouter une `Zone de liste` via le menu `Formulaire`.<br>
