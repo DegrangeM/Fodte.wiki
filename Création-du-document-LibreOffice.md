@@ -12,6 +12,8 @@ Voici un petit tutoriel pour vous guider dans la réalisation pas à pas d'un do
 
 Votre document est prêt, vous pouvez ajouter d'autres zones de textes ou d'autres types de contrôle selon vos besoin.
 
+### Ajout d'une zone de liste et d'une case à cocher
+
 Pour aller plus loin, voici d'autres explications sur l'ajout d'une zone de liste et d'une case à cocher.
 
 1. Réactivez le mode conception, puis ajouter une `Zone de liste` via le menu `Formulaire`.<br>
