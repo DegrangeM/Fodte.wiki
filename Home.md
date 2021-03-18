@@ -1,1 +1,7 @@
-Welcome to the Fodte wiki!
+Fodte (Form Odt Exporter) est un outil permettant d'extraire le contenu des champs de formulaires de documents Libreoffice Writer et d'en générer un fichier tableur (csv).
+
+Vous pouvez l'utiliser pour extraire les informations d'un unique document odt ou bien de plusieurs documents odt s'ils partagent la même structure.
+
+Il vous suffit d'ouvrir le fichier index.html et de glisser-déposer le ou les documents odt sur la page web. Il ne vous reste plus qu'à enregistrer le fichier tableur automatiquement proposé au téléchargement.
+
+Vous trouverez des liens utiles dans le menu de droite.
