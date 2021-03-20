@@ -2,7 +2,7 @@ Fodte (Form Odt Exporter) est un outil permettant d'extraire le contenu des cham
 
 Vous pouvez l'utiliser pour extraire les informations d'un unique document odt ou bien de plusieurs documents odt s'ils partagent la même structure.
 
-Il vous suffit d'ouvrir le fichier index.html et de glisser-déposer le ou les documents odt sur la page web. Il ne vous reste plus qu'à enregistrer le fichier tableur automatiquement proposé au téléchargement.
+Il vous suffit d'[accéder à la version en ligne](https://degrangem.github.io/Fodte/) ou de télécharger l'application et d'ouvrir le fichier `index.html`, puis de glisser-déposer le ou les documents odt sur la page web. Il ne vous reste plus qu'à enregistrer le fichier tableur automatiquement proposé au téléchargement.
 
 Vous trouverez des liens utiles dans le menu de droite.
 
