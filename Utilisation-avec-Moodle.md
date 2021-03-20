@@ -12,7 +12,5 @@
 1. Dans le menu déroulant `Action d'évaluation`, choisir `Télécharger tous les travaux remis`
 
 ### Utilisation de Fodte
-1. Décompresser le fichier obtenu
-1. Sélectionner tous les fichier dans le dossier obtenu et les glisser déposer sur Fodte
-
-_Astuce : Vous pouvez également directement glisser-déposer le fichier zip obtenu !_
+1. Glisser déposer le fichier zip obtenu sur Fodte
+1. Télécharger le fichier tableur obtenu
