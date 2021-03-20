@@ -10,3 +10,5 @@ _Astuce : Pour savoir à qui appartient le fichier, vous pouvez soit mettre un c
 3. Accédez à la [version en ligne](https://degrangem.github.io/Fodte/) (ou téléchargez l'application et ouvrez le fichier `index.html`) et glissez-déposez les documents odt récupérés sur la page web.
 
 4. Il ne vous reste plus qu'à cliquer sur le bouton pour télécharger le fichier tableur.
+
+![image](https://user-images.githubusercontent.com/53106394/111541787-34186400-8771-11eb-91f6-848f938d700b.png)
