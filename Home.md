@@ -5,3 +5,5 @@ Vous pouvez l'utiliser pour extraire les informations d'un unique document odt o
 Il vous suffit d'ouvrir le fichier index.html et de glisser-déposer le ou les documents odt sur la page web. Il ne vous reste plus qu'à enregistrer le fichier tableur automatiquement proposé au téléchargement.
 
 Vous trouverez des liens utiles dans le menu de droite.
+
+![image](https://user-images.githubusercontent.com/53106394/111541787-34186400-8771-11eb-91f6-848f938d700b.png)
