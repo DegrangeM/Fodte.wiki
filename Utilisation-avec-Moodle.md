@@ -14,3 +14,5 @@
 ### Utilisation de Fodte
 1. Décompresser le fichier obtenu
 1. Sélectionner tous les fichier dans le dossier obtenu et les glisser déposer sur Fodte
+
+_Astuce : Vous pouvez également directement glisser-déposer le fichier zip obtenu !_
