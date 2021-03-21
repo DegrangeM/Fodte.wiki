@@ -12,5 +12,7 @@
 1. Dans le menu déroulant `Action d'évaluation`, choisir `Télécharger tous les travaux remis`
 
 ### Utilisation de Fodte
-1. Glisser déposer le fichier zip obtenu sur Fodte
+1. Glisser déposer le fichier zip obtenu sur Fodte<br>
+   _Remarque : si votre fichier zip est trop lourd, il peut être utile de d'abord le décompresser, puis de glisser-déposer les fichiers odt obtenus_
 1. Télécharger le fichier tableur obtenu
+
