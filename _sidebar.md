@@ -1,7 +1,5 @@
 # Français
-[[Accueil|Home]]
-***
-[[Création du document LibreOffice]]
+[[Accueil|Home]]<hr>[[Création du document LibreOffice]]
 ***
 [[Document libreoffice en lecture seule]]
 ***
