@@ -1,12 +1,12 @@
 # Français
-[[Accueil|Home]]
+* [[Accueil|Home]]
 
-[[Création du document LibreOffice]]
+* [[Création du document LibreOffice]]
 
-[[Document libreoffice en lecture seule]]
+* [[Document libreoffice en lecture seule]]
 
-[[Fichier _teacher.odt]]
+* [[Fichier _teacher.odt]]
 
-[[Utilisation avec Moodle]]
+* [[Utilisation avec Moodle]]
 
 # Anglais
