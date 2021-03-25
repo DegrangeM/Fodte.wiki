@@ -14,5 +14,5 @@
 ### Fodte usage
 1. Drag and drop the zip file on the Fodte App<br>
    _Remarque : if your zip file is too large, it might be better to first uncompress it, and then drag and drop the odt files you got_
-1. Download the table file
+1. Download the spreadsheet file
 
