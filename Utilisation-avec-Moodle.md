@@ -1,4 +1,4 @@
-## Utilisation avec Moodle
+## Utilisation avec Moodle grâce à l'activité Devoir
 
 ### Mise en place de l'activité
 1. Créer une activité Devoir
