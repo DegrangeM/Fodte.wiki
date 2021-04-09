@@ -33,7 +33,7 @@ Pour plus de simplicité, vous pouvez intégrer Fodte dans moodle sous la forme 
 1. Enregistrez, puis cliquez à nouveau sur l'engrenage et choissez `Permissions`
 1. Réglez la permission voir le bloc de sorte que seuls les enseignants puissent voir le bloc, puis sauvegardez et désactivez le mode édition.
 
-L'application Fodte et désormais disponible directement sur votre cours moodle !
+L'application Fodte est désormais disponible directement sur votre cours moodle !
 
 <img src="https://user-images.githubusercontent.com/53106394/114239236-1a3ffa80-9986-11eb-95c9-44a75e374b98.png" width="500" />
 
